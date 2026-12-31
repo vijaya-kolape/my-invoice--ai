@@ -19,4 +19,4 @@ Open http://127.0.0.1:8000/docs
 - Word file: 400
 - Duplicate invoice: 409
 
-Built as a learning project with help from Claude (AI).
+
